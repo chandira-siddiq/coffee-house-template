@@ -1,0 +1,114 @@
+/**
+* @license
+*
+* Font Family: Chillax
+* Designed by: Manushi Parikh
+* URL: https://www.fontshare.com/fonts/chillax
+* © 2025 Indian Type Foundry
+*
+* Chillax Extralight 
+* Chillax Light 
+* Chillax Regular 
+* Chillax Medium 
+* Chillax Semibold 
+* Chillax Bold 
+* Chillax Variable (Variable font)
+*/
+
+/* ─── Extralight ─────────────────────────────────────── */
+@font-face {
+  font-family: 'Chillax';
+  src: url('../fonts/Chillax-Extralight.eot'); /* IE9 Compat Modes */
+  src: url('../fonts/Chillax-Extralight.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/Chillax-Extralight.woff2') format('woff2'),
+       url('../fonts/Chillax-Extralight.woff') format('woff'),
+       url('../fonts/Chillax-Extralight.otf') format('opentype'),
+       url('../fonts/Chillax-Extralight.ttf') format('truetype');
+  font-weight: 200;
+  font-display: swap;
+  font-style: normal;
+}
+
+/* ─── Light ──────────────────────────────────────────── */
+@font-face {
+  font-family: 'Chillax';
+  src: url('../fonts/Chillax-Light.eot');
+  src: url('../fonts/Chillax-Light.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/Chillax-Light.woff2') format('woff2'),
+       url('../fonts/Chillax-Light.woff') format('woff'),
+       url('../fonts/Chillax-Light.otf') format('opentype'),
+       url('../fonts/Chillax-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-display: swap;
+  font-style: normal;
+}
+
+/* ─── Regular ────────────────────────────────────────── */
+@font-face {
+  font-family: 'Chillax';
+  src: url('../fonts/Chillax-Regular.eot');
+  src: url('../fonts/Chillax-Regular.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/Chillax-Regular.woff2') format('woff2'),
+       url('../fonts/Chillax-Regular.woff') format('woff'),
+       url('../fonts/Chillax-Regular.otf') format('opentype'),
+       url('../fonts/Chillax-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+}
+
+/* ─── Medium ─────────────────────────────────────────── */
+@font-face {
+  font-family: 'Chillax';
+  src: url('../fonts/Chillax-Medium.eot');
+  src: url('../fonts/Chillax-Medium.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/Chillax-Medium.woff2') format('woff2'),
+       url('../fonts/Chillax-Medium.woff') format('woff'),
+       url('../fonts/Chillax-Medium.otf') format('opentype'),
+       url('../fonts/Chillax-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-display: swap;
+  font-style: normal;
+}
+
+/* ─── Semibold ───────────────────────────────────────── */
+@font-face {
+  font-family: 'Chillax';
+  src: url('../fonts/Chillax-Semibold.eot');
+  src: url('../fonts/Chillax-Semibold.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/Chillax-Semibold.woff2') format('woff2'),
+       url('../fonts/Chillax-Semibold.woff') format('woff'),
+       url('../fonts/Chillax-Semibold.otf') format('opentype'),
+       url('../fonts/Chillax-Semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-display: swap;
+  font-style: normal;
+}
+
+/* ─── Bold ───────────────────────────────────────────── */
+@font-face {
+  font-family: 'Chillax';
+  src: url('../fonts/Chillax-Bold.eot');
+  src: url('../fonts/Chillax-Bold.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/Chillax-Bold.woff2') format('woff2'),
+       url('../fonts/Chillax-Bold.woff') format('woff'),
+       url('../fonts/Chillax-Bold.otf') format('opentype'),
+       url('../fonts/Chillax-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+  font-style: normal;
+}
+
+/* ─── Variable Font ──────────────────────────────────── */
+@font-face {
+  font-family: 'Chillax';
+  src: url('../fonts/Chillax-Variable.eot');
+  src: url('../fonts/Chillax-Variable.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/Chillax-Variable.woff2') format('woff2'),
+       url('../fonts/Chillax-Variable.woff') format('woff'),
+       url('../fonts/Chillax-Variable.otf') format('opentype'),
+       url('../fonts/Chillax-Variable.ttf') format('truetype');
+  font-weight: 200 700;
+  font-display: swap;
+  font-style: normal;
+}
